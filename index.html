@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="MYKX Technologies - Dream, Build, Innovate.">
+  <meta name="theme-color" content="#080b12">
   <title>MYKX Technologies | Official Website</title>
 
   <style>
@@ -29,34 +29,34 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 20px 7%;
+      padding: 14px 7%;
       border-bottom: 1px solid #202938;
+      gap: 24px;
     }
 
-    .brand {
-      font-size: 27px;
-      font-weight: 900;
-      letter-spacing: 2px;
-    }
-
-    .blue { color: #168cff; }
-    .gold { color: #ffc928; }
-    .green { color: #20d65a; }
-    .red { color: #ff3030; }
-
-    .brand small {
+    .brand-logo {
       display: block;
-      font-size: 9px;
-      letter-spacing: 4px;
-      color: #ffffff;
-      text-align: center;
+      width: 175px;
+      max-height: 90px;
+      object-fit: contain;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
     }
 
     nav a {
       color: #cbd5e1;
       text-decoration: none;
-      margin-left: 18px;
       font-size: 13px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #ffc928;
     }
 
     .hero {
@@ -71,11 +71,12 @@
         radial-gradient(ellipse at center, #17243b 0%, #080b12 65%);
     }
 
-    .hero h1 {
-      font-size: clamp(45px, 10vw, 85px);
-      font-weight: 900;
-      letter-spacing: 5px;
-      margin-bottom: 15px;
+    .hero-logo {
+      display: block;
+      width: min(620px, 88vw);
+      height: auto;
+      object-fit: contain;
+      margin-bottom: 22px;
     }
 
     .hero h2 {
@@ -150,11 +151,17 @@
       font-size: 14px;
     }
 
+    .blue { color: #168cff; }
+    .gold { color: #ffc928; }
+    .green { color: #20d65a; }
+    .red { color: #ff3030; }
+
     .projects {
       text-align: center;
     }
 
-    .projects p {
+    .projects p,
+    .contact p {
       color: #aab6c8;
     }
 
@@ -174,11 +181,20 @@
     @media (max-width: 600px) {
       header {
         flex-direction: column;
-        gap: 15px;
+        gap: 12px;
       }
 
-      nav a {
-        margin: 0 7px;
+      .brand-logo {
+        width: 150px;
+        max-height: 78px;
+      }
+
+      nav {
+        gap: 14px;
+      }
+
+      .hero {
+        min-height: 480px;
       }
     }
   </style>
@@ -187,12 +203,15 @@
 <body>
 
   <header>
-    <div class="brand">
-      <span class="blue">M</span><span class="gold">Y</span><span class="green">K</span><span class="red">X</span>
-      <small>TECHNOLOGIES</small>
-    </div>
+    <a href="#" aria-label="Accueil MYKX Technologies">
+      <img
+        class="brand-logo"
+        src="mon-logo-kx.png"
+        alt="Logo officiel MYKX Technologies"
+      >
+    </a>
 
-    <nav>
+    <nav aria-label="Navigation principale">
       <a href="#about">À propos</a>
       <a href="#services">Activités</a>
       <a href="#projects">Projets</a>
@@ -202,9 +221,11 @@
 
   <main>
     <section class="hero">
-      <h1>
-        <span class="blue">M</span><span class="gold">Y</span><span class="green">K</span><span class="red">X</span>
-      </h1>
+      <img
+        class="hero-logo"
+        src="mon-logo-kx.png"
+        alt="MYKX Technologies — Dream, Build, Innovate"
+      >
 
       <h2>Dream. Build. Innovate.</h2>
 
