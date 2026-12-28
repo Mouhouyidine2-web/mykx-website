@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MYKX Technologies - Dream, Build, Innovate.">
+  <title>MYKX Technologies | Official Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080b12;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 7%;
+      border-bottom: 1px solid #202938;
+    }
+
+    .brand {
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .blue { color: #168cff; }
+    .gold { color: #ffc928; }
+    .green { color: #20d65a; }
+    .red { color: #ff3030; }
+
+    .brand small {
+      display: block;
+      font-size: 9px;
+      letter-spacing: 4px;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 13px;
+    }
+
+    .hero {
+      min-height: 570px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 65px 20px;
+      background:
+        radial-gradient(ellipse at center, #17243b 0%, #080b12 65%);
+    }
+
+    .hero h1 {
+      font-size: clamp(45px, 10vw, 85px);
+      font-weight: 900;
+      letter-spacing: 5px;
+      margin-bottom: 15px;
+    }
+
+    .hero h2 {
+      font-size: clamp(20px, 4vw, 32px);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #aab6c8;
+      max-width: 550px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 25px;
+      border: 1px solid #258dff;
+      border-radius: 5px;
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #168cff;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 35px;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .about p {
+      color: #aab6c8;
+    }
+
+    .services {
+      background: #0d1420;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: #141f30;
+      border: 1px solid #26364c;
+      padding: 25px;
+      border-radius: 10px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 10px;
+      font-size: 21px;
+    }
+
+    .service-card p {
+      color: #aab6c8;
+      font-size: 14px;
+    }
+
+    .projects {
+      text-align: center;
+    }
+
+    .projects p {
+      color: #aab6c8;
+    }
+
+    .contact {
+      text-align: center;
+      background: #0d1420;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: #8793a5;
+      font-size: 12px;
+      border-top: 1px solid #202938;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">
+      <span class="blue">M</span><span class="gold">Y</span><span class="green">K</span><span class="red">X</span>
+      <small>TECHNOLOGIES</small>
+    </div>
+
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#services">Activités</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>
+        <span class="blue">M</span><span class="gold">Y</span><span class="green">K</span><span class="red">X</span>
+      </h1>
+
+      <h2>Dream. Build. Innovate.</h2>
+
+      <p>
+        Nous construisons des solutions technologiques
+        et explorons de nouvelles possibilités pour l'avenir.
+      </p>
+
+      <a href="#about" class="btn">Découvrir MYKX</a>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <h2 class="section-title">À propos de MYKX</h2>
+        <p>
+          MYKX Technologies est une marque technologique
+          en construction, portée par une ambition :
+          imaginer, développer et faire évoluer des
+          solutions numériques innovantes.
+        </p>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <h2 class="section-title">Nos domaines</h2>
+
+      <div class="grid">
+        <div class="service-card">
+          <h3 class="blue">MYKX Software</h3>
+          <p>Développement d'applications et de logiciels.</p>
+        </div>
+
+        <div class="service-card">
+          <h3 class="gold">MYKX AI</h3>
+          <p>Exploration de l'intelligence artificielle.</p>
+        </div>
+
+        <div class="service-card">
+          <h3 class="green">MYKX Web</h3>
+          <p>Création de sites web et de plateformes numériques.</p>
+        </div>
+
+        <div class="service-card">
+          <h3 class="red">MYKX Labs</h3>
+          <p>Recherche, expérimentation et innovation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2 class="section-title">Nos projets</h2>
+      <p>
+        Nos projets et réalisations seront présentés ici.
+        Notre aventure technologique commence.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p>
+        Pour toute demande d'information ou collaboration,
+        notre espace de contact sera bientôt disponible.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    MYKX TECHNOLOGIES © 2026 — Dream • Build • Innovate
+  </footer>
+
+</body>
+</html>
